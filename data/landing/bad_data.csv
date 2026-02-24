@@ -1,0 +1,11 @@
+name,email,signup_date,subscription_price
+Alice Johnson,alice@example.com,2024-01-15,29.99
+,missing_name@example.com,2024-01-16,49.99
+Bob Smith,,2024-02-01,19.99
+Charlie Brown,charlie@example.com,,39.99
+Diana Prince,diana@example.com,2024-01-18,-15.00
+Ethan Hunt,ethan@example.com,2024-01-19,0
+Fiona Apple,fiona@example.com,2024-01-20,24.99
+Alice Johnson,alice@example.com,2024-01-15,29.99
+George Lucas,george@example.com,2099-12-31,44.99
+Hannah Montana,hannah@example.com,2024-01-22,not_a_price

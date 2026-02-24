@@ -1,0 +1,6 @@
+name,email,signup_date,subscription_price,extra_column
+Kevin Hart,kevin@example.com,2024-02-01,29.99,unexpected_data
+Laura Palmer,laura@example.com,2024-02-02,39.99,more_extra
+Mike Tyson,mike@example.com,2024-02-03,49.99,drift_value
+Nancy Drew,nancy@example.com,2024-02-04,19.99,schema_change
+Oscar Wilde,oscar@example.com,2024-02-05,59.99,new_field

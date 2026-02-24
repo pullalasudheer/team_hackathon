@@ -1,0 +1,9 @@
+name,email,signup_date,subscription_price,rejection_reason
+,missing_name@example.com,2024-01-16,49.99,Missing name; 
+Bob Smith,,2024-02-01,19.99,Missing email; 
+Charlie Brown,charlie@example.com,,39.99,Missing signup_date; 
+Diana Prince,diana@example.com,2024-01-18,-15.0,Negative price; 
+Ethan Hunt,ethan@example.com,2024-01-19,0.0,Zero price; 
+Alice Johnson,alice@example.com,2024-01-15,29.99,Duplicate row; 
+George Lucas,george@example.com,2099-12-31,44.99,Future date; 
+Hannah Montana,hannah@example.com,2024-01-22,,Invalid price; 
